@@ -1,0 +1,41 @@
+.container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto;
+    border:#f1f1f1;
+    background-color: rgb(96, 92, 128);
+    padding: 10px;
+    gap: 5px;
+    margin: 20px auto;
+    justify-content: center;
+    align-items: center;
+    width: 420px;
+    border-radius: 15px;
+}
+
+.container> div {
+    background-color: #f1f1f1;
+    border: 3px solid black;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    border-radius: 15px;
+}
+
+.bingo-cell:hover {
+    background-color: lightblue;
+    transform: scale(1.3);
+}
+
+.container1 {
+    display: flex;
+    text-align: center;
+    background-color: rosybrown;
+    font-size: 40px;
+    justify-content: space-around;
+    font-weight: bold;
+    width: 440px;
+    margin: 20px auto;
+    border-radius: 15px;
+}

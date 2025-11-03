@@ -1,0 +1,8 @@
+.Fox{
+    border: 5px ;
+    padding: 2px;
+    /*border-style: dottered;*/
+    background: #08856a;
+    text-align: center;
+    padding: 10px 20px 30px;
+}

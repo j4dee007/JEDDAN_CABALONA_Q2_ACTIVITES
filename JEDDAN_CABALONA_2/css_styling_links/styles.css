@@ -1,0 +1,32 @@
+a.link {    
+    color: rgb(15, 71, 59); 
+    text-decoration: none; 
+}
+
+a.visited { 
+    color: green; 
+}
+
+a:hover { 
+    color: purple;
+    text-decoration: underline; 
+}
+
+a:active { 
+    color: black; 
+}
+
+a.button1 {
+    display: inline-block;
+    background-color: rgb(209, 7, 7);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+
+}
+
+a.button1:hover {
+    background-color: rgb(32, 73, 29);
+    font-size:xx-large;
+}
